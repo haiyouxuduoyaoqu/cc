@@ -1,0 +1,913 @@
+{
+  "version": 1,
+  "novelName": "问仙",
+  "projectPath": "./chinese-novelist/20260525-231810-问仙",
+  "totalChapters": 100,
+  "minWordsPerChapter": 3000,
+  "createdAt": "2026-05-25T23:18:10Z",
+  "updatedAt": "2026-05-26T00:00:00Z",
+  "status": "completed",
+  "writingMode": "subagent-parallel",
+  "chapters": [
+    {
+      "chapterNumber": 1,
+      "title": "石桥村",
+      "filePath": "第01章-石桥村.md",
+      "status": "completed",
+      "wordCount": 4328,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 2,
+      "title": "废灵根",
+      "filePath": "第02章-废灵根.md",
+      "status": "completed",
+      "wordCount": 4672,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 3,
+      "title": "淬体之路",
+      "filePath": "第03章-淬体之路.md",
+      "status": "completed",
+      "wordCount": 4481,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 4,
+      "title": "妖祸",
+      "filePath": "第04章-妖祸.md",
+      "status": "completed",
+      "wordCount": 4354,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 5,
+      "title": "最后的药方",
+      "filePath": "第05章-最后的药方.md",
+      "status": "completed",
+      "wordCount": 4665,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 6,
+      "title": "七天七夜",
+      "filePath": "第06章-七天七夜.md",
+      "status": "completed",
+      "wordCount": 3916,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 7,
+      "title": "三天三夜",
+      "filePath": "第07章-三天三夜.md",
+      "status": "completed",
+      "wordCount": 4325,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 8,
+      "title": "外门",
+      "filePath": "第08章-外门.md",
+      "status": "completed",
+      "wordCount": 3151,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 9,
+      "title": "禁区药香",
+      "filePath": "第09章-禁区药香.md",
+      "status": "completed",
+      "wordCount": 6180,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 10,
+      "title": "第一炉丹",
+      "filePath": "第10章-第一炉丹.md",
+      "status": "completed",
+      "wordCount": 4106,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 11,
+      "title": "初识",
+      "filePath": "第11章-初识.md",
+      "status": "completed",
+      "wordCount": 3871,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 12,
+      "title": "药道天赋",
+      "filePath": "第12章-药道天赋.md",
+      "status": "completed",
+      "wordCount": 3131,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 13,
+      "title": "暗流",
+      "filePath": "第13章-暗流.md",
+      "status": "completed",
+      "wordCount": 3881,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 14,
+      "title": "突破练气",
+      "filePath": "第14章-突破练气.md",
+      "status": "completed",
+      "wordCount": 3688,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 15,
+      "title": "资格",
+      "filePath": "第15章-资格.md",
+      "status": "completed",
+      "wordCount": 3966,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 16,
+      "title": "正式弟子",
+      "filePath": "第16章-正式弟子.md",
+      "status": "completed",
+      "wordCount": 3453,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 17,
+      "title": "药堂之争",
+      "filePath": "第17章-药堂之争.md",
+      "status": "completed",
+      "wordCount": 3567,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 18,
+      "title": "以毒攻毒",
+      "filePath": "第18章-以毒攻毒.md",
+      "status": "completed",
+      "wordCount": 4324,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 19,
+      "title": "赏识",
+      "filePath": "第19章-赏识.md",
+      "status": "completed",
+      "wordCount": 3321,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 20,
+      "title": "赵横的陷阱",
+      "filePath": "第20章-赵横的陷阱.md",
+      "status": "completed",
+      "wordCount": 4214,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 21,
+      "title": "自证清白",
+      "filePath": "第21章-自证清白.md",
+      "status": "completed",
+      "wordCount": 3407,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 22,
+      "title": "练气三层",
+      "filePath": "第22章-练气三层.md",
+      "status": "completed",
+      "wordCount": 3420,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 23,
+      "title": "阵法初窥",
+      "filePath": "第23章-阵法初窥.md",
+      "status": "completed",
+      "wordCount": 8270,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 24,
+      "title": "药堂风波",
+      "filePath": "第24章-药堂风波.md",
+      "status": "completed",
+      "wordCount": 5479,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 25,
+      "title": "黑风岭",
+      "filePath": "第25章-黑风岭.md",
+      "status": "completed",
+      "wordCount": 5730,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 26,
+      "title": "丹成",
+      "filePath": "第26章-丹成.md",
+      "status": "completed",
+      "wordCount": 3828,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 27,
+      "title": "外门大比",
+      "filePath": "第27章-外门大比.md",
+      "status": "completed",
+      "wordCount": 4287,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 28,
+      "title": "大比第一日",
+      "filePath": "第28章-大比第一日.md",
+      "status": "completed",
+      "wordCount": 3266,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 29,
+      "title": "对决赵横",
+      "filePath": "第29章-对决赵横.md",
+      "status": "completed",
+      "wordCount": 4659,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 30,
+      "title": "内门之门",
+      "filePath": "第30章-内门之门.md",
+      "status": "completed",
+      "wordCount": 3657,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 31,
+      "title": "内门",
+      "filePath": "第31章-内门.md",
+      "status": "completed",
+      "wordCount": 3858,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 32,
+      "title": "药峰",
+      "filePath": "第32章-药峰.md",
+      "status": "completed",
+      "wordCount": 4089,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 33,
+      "title": "陆青云的试探",
+      "filePath": "第33章-陆青云的试探.md",
+      "status": "completed",
+      "wordCount": 3405,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 34,
+      "title": "沈幽兰",
+      "filePath": "第34章-沈幽兰.md",
+      "status": "completed",
+      "wordCount": 3289,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 35,
+      "title": "丹道比试",
+      "filePath": "第35章-丹道比试.md",
+      "status": "completed",
+      "wordCount": 3028,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 36,
+      "title": "五行融合",
+      "filePath": "第36章-五行融合.md",
+      "status": "completed",
+      "wordCount": 4354,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 37,
+      "title": "玉佩的秘密",
+      "filePath": "第37章-玉佩的秘密.md",
+      "status": "completed",
+      "wordCount": 3636,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 38,
+      "title": "筑基之路",
+      "filePath": "第38章-筑基之路.md",
+      "status": "completed",
+      "wordCount": 5457,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 39,
+      "title": "新的起点",
+      "filePath": "第39章-新的起点.md",
+      "status": "completed",
+      "wordCount": 6427,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 40,
+      "title": "宗门秘境",
+      "filePath": "第40章-宗门秘境.md",
+      "status": "completed",
+      "wordCount": 4186,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 41,
+      "title": "秘境探险",
+      "filePath": "第41章-秘境探险.md",
+      "status": "completed",
+      "wordCount": 4045,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 42,
+      "title": "药园",
+      "filePath": "第42章-药园.md",
+      "status": "completed",
+      "wordCount": 4242,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 43,
+      "title": "陆青云的面目",
+      "filePath": "第43章-陆青云的面目.md",
+      "status": "completed",
+      "wordCount": 3286,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 44,
+      "title": "秘境之战",
+      "filePath": "第44章-秘境之战.md",
+      "status": "completed",
+      "wordCount": 3787,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 45,
+      "title": "休整",
+      "filePath": "第45章-休整.md",
+      "status": "completed",
+      "wordCount": 3856,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 46,
+      "title": "炼器之道",
+      "filePath": "第46章-炼器之道.md",
+      "status": "completed",
+      "wordCount": 5630,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 47,
+      "title": "问仙真人",
+      "filePath": "第47章-问仙真人.md",
+      "status": "completed",
+      "wordCount": 3762,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 48,
+      "title": "身世之谜",
+      "filePath": "第48章-身世之谜.md",
+      "status": "completed",
+      "wordCount": 4817,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 49,
+      "title": "暗中布局",
+      "filePath": "第49章-暗中布局.md",
+      "status": "completed",
+      "wordCount": 5174,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 50,
+      "title": "反击",
+      "filePath": "第50章-反击.md",
+      "status": "completed",
+      "wordCount": 4357,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 51,
+      "title": "宗门任务",
+      "filePath": "第51章-宗门任务.md",
+      "status": "completed",
+      "wordCount": 4374,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 52,
+      "title": "迷雾镇",
+      "filePath": "第52章-迷雾镇.md",
+      "status": "completed",
+      "wordCount": 3111,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 53,
+      "title": "矿洞深处",
+      "filePath": "第53章-矿洞深处.md",
+      "status": "completed",
+      "wordCount": 3042,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 54,
+      "title": "证据",
+      "filePath": "第54章-证据.md",
+      "status": "completed",
+      "wordCount": 3292,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 55,
+      "title": "玄风城",
+      "filePath": "第55章-玄风城.md",
+      "status": "completed",
+      "wordCount": 4752,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 56,
+      "title": "追杀",
+      "filePath": "第56章-追杀.md",
+      "status": "completed",
+      "wordCount": 4653,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 57,
+      "title": "神秘组织",
+      "filePath": "第57章-神秘组织.md",
+      "status": "completed",
+      "wordCount": 4415,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 58,
+      "title": "重逢",
+      "filePath": "第58章-重逢.md",
+      "status": "completed",
+      "wordCount": 5251,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 59,
+      "title": "问仙洞府",
+      "filePath": "第59章-问仙洞府.md",
+      "status": "completed",
+      "wordCount": 5768,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 60,
+      "title": "闭关",
+      "filePath": "第60章-闭关.md",
+      "status": "completed",
+      "wordCount": 3932,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 61,
+      "title": "父母的足迹",
+      "filePath": "第61章-父母的足迹.md",
+      "status": "completed",
+      "wordCount": 3453,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 62,
+      "title": "天道之秘",
+      "filePath": "第62章-天道之秘.md",
+      "status": "completed",
+      "wordCount": 3516,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 63,
+      "title": "金丹",
+      "filePath": "第63章-金丹.md",
+      "status": "completed",
+      "wordCount": 4216,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 64,
+      "title": "回归",
+      "filePath": "第64章-回归.md",
+      "status": "completed",
+      "wordCount": 3772,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 65,
+      "title": "宗门危机",
+      "filePath": "第65章-宗门危机.md",
+      "status": "completed",
+      "wordCount": 3883,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 66,
+      "title": "暗中联络",
+      "filePath": "第66章-暗中联络.md",
+      "status": "completed",
+      "wordCount": 3769,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 67,
+      "title": "沈幽兰的抉择",
+      "filePath": "第67章-沈幽兰的抉择.md",
+      "status": "completed",
+      "wordCount": 3327,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 68,
+      "title": "逃亡",
+      "filePath": "第68章-逃亡.md",
+      "status": "completed",
+      "wordCount": 4455,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 69,
+      "title": "问仙台",
+      "filePath": "第69章-问仙台.md",
+      "status": "completed",
+      "wordCount": 4165,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 70,
+      "title": "真相大白",
+      "filePath": "第70章-真相大白.md",
+      "status": "completed",
+      "wordCount": 5196,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 71,
+      "title": "对峙",
+      "filePath": "第71章-对峙.md",
+      "status": "completed",
+      "wordCount": 4438,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 72,
+      "title": "第一战",
+      "filePath": "第72章-第一战.md",
+      "status": "completed",
+      "wordCount": 3118,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 73,
+      "title": "援军",
+      "filePath": "第73章-援军.md",
+      "status": "completed",
+      "wordCount": 3375,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 74,
+      "title": "禁术",
+      "filePath": "第74章-禁术.md",
+      "status": "completed",
+      "wordCount": 3166,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 75,
+      "title": "背水一战",
+      "filePath": "第75章-背水一战.md",
+      "status": "completed",
+      "wordCount": 5283,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 76,
+      "title": "混元觉醒",
+      "filePath": "第76章-混元觉醒.md",
+      "status": "completed",
+      "wordCount": 3580,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 77,
+      "title": "巅峰对决",
+      "filePath": "第77章-巅峰对决.md",
+      "status": "completed",
+      "wordCount": 6516,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 78,
+      "title": "陆青云的末路",
+      "filePath": "第78章-陆青云的末路.md",
+      "status": "completed",
+      "wordCount": 3676,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 79,
+      "title": "战后",
+      "filePath": "第79章-战后.md",
+      "status": "completed",
+      "wordCount": 3479,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 80,
+      "title": "新的长老",
+      "filePath": "第80章-新的长老.md",
+      "status": "completed",
+      "wordCount": 3359,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 81,
+      "title": "更大的阴谋",
+      "filePath": "第81章-更大的阴谋.md",
+      "status": "completed",
+      "wordCount": 3144,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 82,
+      "title": "联盟",
+      "filePath": "第82章-联盟.md",
+      "status": "completed",
+      "wordCount": 3184,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 83,
+      "title": "天劫",
+      "filePath": "第83章-天劫.md",
+      "status": "completed",
+      "wordCount": 3184,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 84,
+      "title": "渡劫",
+      "filePath": "第84章-渡劫.md",
+      "status": "completed",
+      "wordCount": 3092,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 85,
+      "title": "真相",
+      "filePath": "第85章-真相.md",
+      "status": "completed",
+      "wordCount": 3161,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 86,
+      "title": "最终之战的准备",
+      "filePath": "第86章-最终之战的准备.md",
+      "status": "completed",
+      "wordCount": 4338,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 87,
+      "title": "寻亲",
+      "filePath": "第87章-寻亲.md",
+      "status": "completed",
+      "wordCount": 4179,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 88,
+      "title": "团聚",
+      "filePath": "第88章-团聚.md",
+      "status": "completed",
+      "wordCount": 4467,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 89,
+      "title": "天道意志",
+      "filePath": "第89章-天道意志.md",
+      "status": "completed",
+      "wordCount": 3530,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 90,
+      "title": "最终之战",
+      "filePath": "第90章-最终之战.md",
+      "status": "completed",
+      "wordCount": 5270,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 91,
+      "title": "牺牲",
+      "filePath": "第91章-牺牲.md",
+      "status": "completed",
+      "wordCount": 4374,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 92,
+      "title": "问道",
+      "filePath": "第92章-问道.md",
+      "status": "completed",
+      "wordCount": 3410,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 93,
+      "title": "对话天道",
+      "filePath": "第93章-对话天道.md",
+      "status": "completed",
+      "wordCount": 4406,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 94,
+      "title": "新的契约",
+      "filePath": "第94章-新的契约.md",
+      "status": "completed",
+      "wordCount": 3538,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 95,
+      "title": "告别",
+      "filePath": "第95章-告别.md",
+      "status": "completed",
+      "wordCount": 3083,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 96,
+      "title": "重生",
+      "filePath": "第96章-重生.md",
+      "status": "completed",
+      "wordCount": 3017,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 97,
+      "title": "善后",
+      "filePath": "第97章-善后.md",
+      "status": "completed",
+      "wordCount": 4006,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 98,
+      "title": "新的旅程",
+      "filePath": "第98章-新的旅程.md",
+      "status": "completed",
+      "wordCount": 5513,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 99,
+      "title": "传承",
+      "filePath": "第99章-传承.md",
+      "status": "completed",
+      "wordCount": 3693,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 100,
+      "title": "问仙",
+      "filePath": "第100章-问仙.md",
+      "status": "completed",
+      "wordCount": 3525,
+      "wordCountPass": true,
+      "retryCount": 0
+    }
+  ]
+}
